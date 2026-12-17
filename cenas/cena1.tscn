@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://d1aosyxjwhrc6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v7a4y"]
+size = Vector2(1178, 179)
+
+[node name="cena1" type="Node2D" unique_id=762830109]
+
+[node name="fundo" type="ColorRect" parent="." unique_id=148519344]
+offset_right = 1157.0
+offset_bottom = 643.0
+color = Color(0.5052084, 0.056698784, 0.03910531, 1)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1511333267]
+position = Vector2(0, 475)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1937511365]
+position = Vector2(578, 87.5)
+shape = SubResource("RectangleShape2D_v7a4y")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D/CollisionShape2D" unique_id=354245072]
+offset_left = -586.0
+offset_top = -88.5
+offset_right = 586.0
+offset_bottom = 94.5
+color = Color(0.21354169, 0.04539863, 0.008407149, 1)
